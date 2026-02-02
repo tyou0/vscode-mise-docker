@@ -1,0 +1,19 @@
+services:
+  code-server:
+    image: lscr.io/linuxserver/code-server:latest
+    container_name: code-server
+    environment:
+      - PUID=${PUID}
+      - PGID=${PGID}
+      - TZ=${TZ}
+      - PASSWORD=${PASSWORD}
+      - SUDO_PASSWORD=${SUDO_PASSWORD}
+    volumes:
+      - ./config:/config
+      # Mount the mise data directory to persist tools/sdks separately
+      - ./mise_data:/config/.local/share/mise
+      # Mount the install script into the container
+      - ./install_mise.sh:/config/install_mise.sh
+    ports:
+      - ${PORT}:8443
+    restart: unless-stopped
