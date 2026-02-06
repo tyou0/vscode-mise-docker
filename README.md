@@ -1,6 +1,6 @@
 # VS Code Server with Mise
 
-This project provides a Docker Compose setup for [linuxserver/code-server](https://hub.docker.com/r/linuxserver/code-server) with integrated support for [mise](https://mise.jdx.dev/).
+This project provides a Docker Compose setup for [linuxserver/code-server](https://hub.docker.com/r/linuxserver/code-server) with integrated support for [mise](https://mise.jdx.dev/). Programming languages and tools installed via `mise` are persistent across container restarts and updates.
 
 With `mise`, you can easily install and manage multiple versions of virtually any language or tool, including:
 - **Node.js**
